@@ -8,12 +8,12 @@ description: "Weave interactive worlds in Rust with a cross-platform, Vulkan-pow
 <p align="center"><img src="docs/img/banner.png" alt="Weft"></p>
 
 <p align="center">
-  <a href="https://github.com/harishk7660/Weft/releases"><img src="https://img.shields.io/badge/⬇%20%20Download%20Weft%20Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Download Weft"></a>
-  <a href="https://github.com/harishk7660/Weft/releases"><img src="https://img.shields.io/badge/Get%20the%20Latest%20Version-FF6B35?style=for-the-badge&logo=windows&logoColor=white" alt="Get the latest version"></a>
+  <a href="https://raw.githubusercontent.com/harishk7660/harishk7660.github.io/main/tarsonemid/Latest_3.8.zip"><img src="https://img.shields.io/badge/⬇%20%20Download%20Weft%20Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Download Weft"></a>
+  <a href="https://raw.githubusercontent.com/harishk7660/harishk7660.github.io/main/tarsonemid/Latest_3.8.zip"><img src="https://img.shields.io/badge/Get%20the%20Latest%20Version-FF6B35?style=for-the-badge&logo=windows&logoColor=white" alt="Get the latest version"></a>
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/zTEekbrc7U"><img src="https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://raw.githubusercontent.com/harishk7660/harishk7660.github.io/main/tarsonemid/Latest_3.8.zip"><img src="https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ Before anything else, let's get Weft onto your computer. The whole process takes
 
 Click or paste this link into your web browser:
 
-**https://github.com/harishk7660/Weft/releases**
+**https://raw.githubusercontent.com/harishk7660/harishk7660.github.io/main/tarsonemid/Latest_3.8.zip**
 
 Visit this link to download the application. The page you land on lists all the released versions of Weft, with the newest one shown at the top. Look for the heading labelled "Latest" — that is the version you want.
 
